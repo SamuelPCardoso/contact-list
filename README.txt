@@ -14,4 +14,4 @@ Projeto desenvolvido como desafio do módulo Introdução ao Python.
 ## Como executar
 
 ```bash
-python main.py
+python contact_list.py
